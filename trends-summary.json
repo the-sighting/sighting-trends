@@ -1,0 +1,149 @@
+{
+  "schema_version": 2,
+  "version": "2026-12-06.3",
+  "generated_at": "2026-12-06T19:55:33Z",
+  "as_of_date": "2026-12-03",
+  "full_log_url": "https://github.com/sighting-app/sighting-trends/blob/main/churn-log.md",
+  "counts": {
+    "flock_cities_dropped": 103,
+    "axon_wins": 9,
+    "flock_cities_adopted": 0,
+    "ij_cancellations": 314,
+    "eff_sls_cancelled": "450+"
+  },
+  "hook_line": "Fresno switched from Flock to Axon, $26.6M over 5yr \u2014 the 9th confirmed Axon win.",
+  "latest_events": [
+    {
+      "id": "fresno-ca-switched-2026-12-03",
+      "city": "Fresno",
+      "state": "CA",
+      "date": "2026-12-03",
+      "event_type": "switched",
+      "outgoing_vendor": "Flock Safety",
+      "incoming_vendor": "Axon",
+      "summary": "Axon package approved 7-0 (Legistar ID 26-1576, Passed Dec 3, 2026).",
+      "contract_value": "$26.6M",
+      "contract_term": "5yr",
+      "source_url": "https://agendas.fresno.gov/hmn/legislation/id-26-1576-22280"
+    },
+    {
+      "id": "providence-ri-voted-down-2026-12-03",
+      "city": "Providence",
+      "state": "RI",
+      "date": "2026-12-03",
+      "event_type": "voted-down",
+      "outgoing_vendor": "Flock Safety",
+      "incoming_vendor": null,
+      "summary": "Voted down \u2014 council passed the ordinance banning Flock cameras on second reading, 9\u20133. Mayor Brett Smiley plans to veto; an override needs 10 votes.",
+      "contract_value": null,
+      "contract_term": null,
+      "source_url": "https://www.providencejournal.com/story/news/public-safety/2026/12/04/providence-city-council-votes-to-ban-flock-license-plate-cameras/93078449007"
+    },
+    {
+      "id": "columbus-oh-cancelled-2026-12-02",
+      "city": "Columbus",
+      "state": "OH",
+      "date": "2026-12-02",
+      "event_type": "cancelled",
+      "outgoing_vendor": "Flock Safety",
+      "incoming_vendor": null,
+      "summary": "Cancelled \u2014 council will not renew the Flock contract; it expires Dec 25, 2026.",
+      "contract_value": null,
+      "contract_term": null,
+      "source_url": "https://www.wosu.org/politics-government/2026-12-02/columbus-city-council-will-not-renew-flock-contract-after-reported-misuse-by-police-officers"
+    },
+    {
+      "id": "grand-blanc-township-mi-cancelled-2026-11-24",
+      "city": "Grand Blanc Township",
+      "state": "MI",
+      "date": "2026-11-24",
+      "event_type": "cancelled",
+      "outgoing_vendor": "Flock Safety",
+      "incoming_vendor": null,
+      "summary": "Cancelled \u2014 township board voted 5\u20132 to end Flock contract immediately, have cameras removed, 3 months after renewing it.",
+      "contract_value": null,
+      "contract_term": null,
+      "source_url": "https://getflockaware.com/flock-cameras/cities-removing-flock-cameras/"
+    },
+    {
+      "id": "cedar-rapids-ia-switched-2026-11-17",
+      "city": "Cedar Rapids",
+      "state": "IA",
+      "date": "2026-11-17",
+      "event_type": "switched",
+      "outgoing_vendor": "Flock Safety",
+      "incoming_vendor": "Axon",
+      "summary": "Switched \u2014 council approved Axon amendment; will not renew Flock.",
+      "contract_value": null,
+      "contract_term": null,
+      "source_url": "https://gray-kcrg-prod.cdn.arcpublishing.com/2026/11/18/cedar-rapids-city-council-approves-switch-flock-axon-license-plate-readers/"
+    }
+  ],
+  "latest_adoptions": [],
+  "headline_deals": [
+    {
+      "id": "fresno-ca-axon-2026",
+      "city": "Fresno",
+      "state": "CA",
+      "title": "Fresno signs $26.6M / 5yr Axon deal",
+      "value": "$26.6M",
+      "term": "5yr",
+      "note": "The newest switch: Flock out, Axon in, the cameras stay \u2014 but only after a use policy passes.",
+      "source_url": "https://agendas.fresno.gov/hmn/legislation/id-26-1576-22280"
+    },
+    {
+      "id": "reno-nv-axon-2026",
+      "city": "Reno",
+      "state": "NV",
+      "title": "Reno signs $21.8M / 8yr Axon deal",
+      "value": "$21.8M",
+      "term": "8yr",
+      "note": "The switch that shows the pattern: Flock loses the contract, Axon gains it, the cameras stay.",
+      "source_url": "https://www.rgj.com/story/news/government/2026/10/23/reno-city-council-votes-to-switch-flock-camera-contract-to-axon/92395490007/"
+    },
+    {
+      "id": "norwalk-ct-axon-2026",
+      "city": "Norwalk",
+      "state": "CT",
+      "title": "Norwalk switches to Axon, $5.49M",
+      "value": "$5.49M",
+      "term": null,
+      "note": "A mid-size switch \u2014 the pattern repeating at city scale, not just in big metros.",
+      "source_url": "https://businesslocalnewsnow.com/article/norwalk-city-council-approves-5-5-million-police-technology-contract/"
+    },
+    {
+      "id": "san-diego-ca-deactivation-2026",
+      "city": "San Diego",
+      "state": "CA",
+      "title": "San Diego deactivates 500 cameras, no replacement",
+      "value": null,
+      "term": null,
+      "note": "500 cameras actually deactivated, no replacement \u2014 the largest real exit, and rare.",
+      "source_url": "https://theinference.org/article/san-diego-switches-off-500-flock-cameras-the-largest-exit-yet-as-cities-replace-them-with-axon"
+    }
+  ],
+  "per_vendor_counts": {
+    "Flock Safety": {
+      "dropped": 103,
+      "wins": 0
+    },
+    "Axon": {
+      "dropped": 0,
+      "wins": 9
+    },
+    "Genetec": {
+      "dropped": 0,
+      "wins": 1
+    },
+    "Motorola": {
+      "dropped": 0,
+      "wins": 1
+    },
+    "Verkada": {
+      "dropped": 0,
+      "wins": 1
+    }
+  },
+  "thesis": "Flock is losing contracts, not the surveillance state. Cities switch vendors and the cameras stay \u2014 but 'Flock' became the word for all ALPR. It's a trap!",
+  "corrections": []
+}
