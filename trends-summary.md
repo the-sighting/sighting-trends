@@ -1,6 +1,6 @@
 # Follow the Trends — weekly summary
 
-**Version:** 2026-12-06.3
+**Version:** 2026-12-07.2
 
 **Trends as of:** Dec 3, 2026
 
@@ -12,8 +12,8 @@ Fresno switched from Flock to Axon, $26.6M over 5yr — the 9th confirmed Axon w
 
 ## Counts
 
-- Cities that have dropped Flock: **103**
-- Cities that have adopted Flock: **0**
+- Cities that have dropped Flock: **104**
+- Cities that have adopted ALPR: **0**
 - Confirmed Axon wins: **9**
 - Institute for Justice cancellations: **314**
 - EFF / Surveillance Technology Oversight Project: **450+**
@@ -46,15 +46,15 @@ Cancelled — township board voted 5–2 to end Flock contract immediately, have
 
 Source: https://getflockaware.com/flock-cameras/cities-removing-flock-cameras/
 
-### 5. Cedar Rapids, IA — Nov 17, 2026 — Switched
+### 5. Kirksville, MO — Nov 23, 2026 — Cancelled
 
-Switched — council approved Axon amendment; will not renew Flock.
+Cancelled — council voted unanimously to terminate the Flock contract at the end of its current one-year term; cameras stay up until the renewal date next ye…
 
-Source: https://gray-kcrg-prod.cdn.arcpublishing.com/2026/11/18/cedar-rapids-city-council-approves-switch-flock-axon-license-plate-readers/
+Source: https://kirksvilledailyexpress.com/2026/11/28/kirksville-city-council-terminates-flock-camera-contract/
 
 ## Latest adoptions — newest first
 
-Cities that adopted Flock — a first Flock contract, verified the same way as the drops above. A renewal or extension of an existing Flock system is not an adoption and never appears here.
+Cities/communities that adopted ALPR for the first time — any brand, verified the same way as the drops above. A renewal or extension of an existing system is not an adoption, and a vendor switch is not an adoption — neither appears here.
 
 None verified yet.
 
@@ -83,7 +83,7 @@ Source: Institute for Justice, as of Dec 1, 2026 — https://ij.org/article/inst
 
 ## Per-vendor counts
 
-- **Flock Safety:** 103 cities dropped, 0 wins
+- **Flock Safety:** 104 cities dropped, 0 wins
 - **Axon:** 0 dropped, 9 wins
 - **Genetec:** 0 dropped, 1 win
 - **Motorola:** 0 dropped, 1 win

@@ -50,7 +50,7 @@ absent (null or omitted) and the app must render without it.
 
 | # | Field | Type | Req. | Format / constraints | App use |
 |---|---|---|---|---|---|
-| 1.1.1 | `schema_version` | integer | Required | `2` for this schema (v2, Dec 6, 2026 — adds Flock adoption tracking: `counts.flock_cities_adopted` §1.2.5 and `latest_adoptions` §1.4A). Bump only when the shape changes (a field added, removed, renamed, or retyped). The app rejects a file whose `schema_version` is higher than the version it understands, and falls back to its bundled copy. | Compatibility gate. Never displayed. |
+| 1.1.1 | `schema_version` | integer | Required | `3` for this schema (v3, Dec 7, 2026 — adoptions broadened to any brand: `counts.flock_cities_adopted` renamed to `counts.cities_adopted` §1.2.5, `latest_adoptions[].incoming_vendor` now any vendor §1.4A.8). Bump only when the shape changes (a field added, removed, renamed, or retyped). The app rejects a file whose `schema_version` is higher than the version it understands, and falls back to its bundled copy. | Compatibility gate. Never displayed. |
 | 1.1.2 | `version` | string | Required | Date-based, `YYYY-MM-DD.N` where `N` is the publish sequence for that day starting at 1, e.g. `2026-12-04.1`. Monotonically increasing; the app compares versions lexicographically to decide whether a fetched file is newer. See §3. | Never displayed directly; drives the update check. |
 | 1.1.3 | `generated_at` | string | Required | ISO 8601 UTC timestamp, `YYYY-MM-DDTHH:MM:SSZ`, e.g. `2026-12-04T14:30:00Z`. The moment Stage 4 regenerated the file. | Never displayed directly; audit trail. |
 | 1.1.4 | `as_of_date` | string | Required | Date, `YYYY-MM-DD`. The date the trends are current as of — normally the date of the newest event in the log, or the publish date if no new event since the last version. This is the date the UI shows. (RULED Dec 5, 2026 — §5 point 2.) | Header on "Follow the Trends" and on vendor detail links: "trends as of Dec 4". Also the offline note: "No connection — showing trends as of [date]." |
@@ -64,7 +64,7 @@ absent (null or omitted) and the app must render without it.
 | 1.2.2 | `counts.axon_wins` | integer | Required | ≥ 0. Confirmed Axon wins (a council record or local-news corroboration; a vendor press release alone is never a win). Current value: **8**. | Counts row, second number: "Axon wins (8)". |
 | 1.2.3 | `counts.ij_cancellations` | integer | Required | ≥ 0. Institute for Justice database cancellation count. Current value: **314**. Month-precision source; the file carries the count only, not per-entry dates. | Counts row, third number: "IJ cancellations (314)". |
 | 1.2.4 | `counts.eff_sls_cancelled` | string | Required | A count with a `+` suffix, e.g. `"450+"`. A string, not an integer, because the source (SLS prose page, "450+ Flock customers cancelled") is a claim with a floor, not an exact dataset count. Pattern: `^[0-9]+\+$`. | Counts row, fourth number: "EFF/SLS (450+)". |
-| 1.2.5 | `counts.flock_cities_adopted` | integer | Required | ≥ 0. Count of cities that have adopted Flock — a first Flock contract, verified the same way as the drops (a council record or local-news corroboration; a vendor press release alone is never an adoption). Counted from the verified rows in the pipeline's adoptions log, never from the churn log. A renewal or extension of an existing Flock system is never an adoption. Current value: **0** (no verified adoptions recorded yet). | Counts row, fifth number: "cities adopted Flock (0)". |
+| 1.2.5 | `counts.cities_adopted` | integer | Required | ≥ 0. Count of cities/communities that adopted ALPR for the first time — any brand, verified the same way as the drops (a council record or local-news corroboration; a vendor press release alone is never an adoption). Counted from the verified rows in the pipeline's adoptions log, never from the churn log. A renewal or extension of an existing system is never an adoption, and a vendor switch is never an adoption. Current value: **0** (no verified adoptions recorded yet). | Counts row, fifth number: "cities adopted ALPR (0)". |
 
 The five counts move only when the data moves. They are recomputed from the
 full log at every regeneration; the publisher never hand-edits them.
@@ -99,14 +99,16 @@ the detail view is place + date + event type + outgoing/incoming vendor +
 contract value + term + source link — all covered by 1.4.3–1.4.12. No
 additional detail field is required.
 
-### 1.4A Latest adoptions — five, newest-first (v2, Dec 6, 2026)
+### 1.4A Latest adoptions — five, newest-first (v3, Dec 7, 2026)
 
-Adoptions are tracked alongside drops (ruled Dec 6, 2026, Sonny): a
-headline adoption count (§1.2.5) plus the adoption events listed. An
-adoption is a city's FIRST Flock contract — a renewal or extension of an
-existing Flock system is never an adoption. "Adopted" is not a churn
-taxonomy value (§1.4.6): adoption rows live in the pipeline's adoptions
-log, never in the churn log, and never count as churn.
+Adoptions are tracked alongside drops (ruled Dec 6, 2026, Sonny;
+broadened to any brand Dec 7, 2026, Sonny): a headline adoption count
+(§1.2.5) plus the adoption events listed. An adoption is the first time
+the tech is brought into a city/community/town — any brand. A renewal or
+extension of an existing system is never an adoption, and a vendor switch
+is never an adoption. "Adopted" is not a churn taxonomy value (§1.4.6):
+adoption rows live in the pipeline's adoptions log, never in the churn
+log, and never count as churn.
 
 | # | Field | Type | Req. | Format / constraints | App use |
 |---|---|---|---|---|---|
@@ -117,7 +119,7 @@ log, never in the churn log, and never count as churn.
 | 1.4A.5 | `latest_adoptions[].date` | string | Required | As §1.4.5 — date of the decision, `YYYY-MM-DD`. | Event row: date. |
 | 1.4A.6 | `latest_adoptions[].event_type` | string (enum) | Required | Always `"adopted"`. The only value valid in this array. | Event row: the event-type tag, shown as the word "Adopted". |
 | 1.4A.7 | `latest_adoptions[].outgoing_vendor` | string or null | Required (nullable) | Always `null` — an adoption drops no vendor. | Event detail: outgoing vendor (none). |
-| 1.4A.8 | `latest_adoptions[].incoming_vendor` | string or null | Required (nullable) | Always `"Flock Safety"` — the vendor being adopted. | Event detail: incoming vendor. |
+| 1.4A.8 | `latest_adoptions[].incoming_vendor` | string or null | Required (nullable) | The vendor being adopted — any brand (Flock Safety, Axon, Vigilant, Genetec, etc.), or null if the log row does not name one. | Event detail: incoming vendor. |
 | 1.4A.9 | `latest_adoptions[].summary` | string | Required | As §1.4.9, ≤ 160 characters, e.g. `"City council approved a first Flock contract, 6–1."` | Event row: the one-line description. |
 | 1.4A.10 | `latest_adoptions[].contract_value` | string or null | Optional | As §1.4.10. | Event detail: contract value + term where known. |
 | 1.4A.11 | `latest_adoptions[].contract_term` | string or null | Optional | As §1.4.11. | Event detail, with contract value. |
@@ -189,7 +191,7 @@ the taxonomy are asserted as current fact in this draft.
   "counts": {
     "flock_cities_dropped": 101,
     "axon_wins": 8,
-    "flock_cities_adopted": 0,
+    "cities_adopted": 0,
     "ij_cancellations": 314,
     "eff_sls_cancelled": "450+"
   },
@@ -384,7 +386,7 @@ These were genuine gaps in the source documents. All ten are now RULED; the ruli
 7. **Taxonomy spelling — RULED Dec 5, 2026.** The file normalises to `"paused"` / `"voted-down"` (§1.4.6); the app displays them as words ("Paused", "Voted down"), never the raw slug. Brainstorm §8.3 carries the matching edit (applied Dec 5, 2026).
 8. **Placement — RULED Dec 5, 2026.** `trends-summary.json` + `trends-summary.json.sha256` at the repo root, published at the next publish (next watch — Monday Dec 7, 2026 — or next verified event). This schema doc is placed in the repo too, as `trends-summary-schema.md`, so the contract sits beside the file it describes. The goal-files copy stays as the working copy.
 9. **Schema evolution — RULED Dec 5, 2026.** §1.1.1 stands: the app rejects a higher `schema_version` and falls back to its bundled copy. A v2 ships only with the app update that understands it. The repo root always holds the latest version only; older versions live in git history.
-10. **Flock adoptions tracked — RULED Dec 6, 2026 (Sonny).** Adoptions are tracked alongside drops: a headline adoption count (`counts.flock_cities_adopted`, §1.2.5) plus the adoption events listed (`latest_adoptions`, §1.4A, newest-first, max 5). An adoption is a city's first Flock contract, verified the same way as a drop; a renewal or extension is never an adoption, and "adopted" is not a churn taxonomy value — adoption rows live in the pipeline's adoptions log, never in the churn log. This is schema v2 (§1.1.1). The 0.5.0 app understands v1 and rejects a higher version, falling back to its bundled copy — that fallback is by design, not a bug; the app shows the v2 adoptions only after an app build that understands v2.
+10. **ALPR adoptions tracked, any brand — RULED Dec 6, 2026 (Sonny); broadened Dec 7, 2026 (Sonny).** Adoptions are tracked alongside drops: a headline adoption count (`counts.cities_adopted`, §1.2.5) plus the adoption events listed (`latest_adoptions`, §1.4A, newest-first, max 5). An adoption is the first time the tech is brought into a city/community/town — any brand; a renewal or extension is never an adoption, and a vendor switch is never an adoption, and "adopted" is not a churn taxonomy value — adoption rows live in the pipeline's adoptions log, never in the churn log. This is schema v3 (§1.1.1). The 0.5.0 app understands v1 and rejects a higher version, falling back to its bundled copy — that fallback is by design, not a bug; the app shows the v3 adoptions only after an app build that understands v3.
 ## Sources
 
 - Discoverability doc, `goals/database-and-trends-discoverability/files/database-trends-discoverability-20261204.md` §2 (UI requirements), §5–§6.

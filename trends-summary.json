@@ -1,13 +1,13 @@
 {
-  "schema_version": 2,
-  "version": "2026-12-06.3",
-  "generated_at": "2026-12-06T19:55:33Z",
+  "schema_version": 3,
+  "version": "2026-12-07.2",
+  "generated_at": "2026-12-07T20:17:01Z",
   "as_of_date": "2026-12-03",
   "full_log_url": "https://github.com/sighting-app/sighting-trends/blob/main/churn-log.md",
   "counts": {
-    "flock_cities_dropped": 103,
+    "flock_cities_dropped": 104,
     "axon_wins": 9,
-    "flock_cities_adopted": 0,
+    "cities_adopted": 0,
     "ij_cancellations": 314,
     "eff_sls_cancelled": "450+"
   },
@@ -66,17 +66,17 @@
       "source_url": "https://getflockaware.com/flock-cameras/cities-removing-flock-cameras/"
     },
     {
-      "id": "cedar-rapids-ia-switched-2026-11-17",
-      "city": "Cedar Rapids",
-      "state": "IA",
-      "date": "2026-11-17",
-      "event_type": "switched",
+      "id": "kirksville-mo-cancelled-2026-11-23",
+      "city": "Kirksville",
+      "state": "MO",
+      "date": "2026-11-23",
+      "event_type": "cancelled",
       "outgoing_vendor": "Flock Safety",
-      "incoming_vendor": "Axon",
-      "summary": "Switched \u2014 council approved Axon amendment; will not renew Flock.",
-      "contract_value": null,
+      "incoming_vendor": null,
+      "summary": "Cancelled \u2014 council voted unanimously to terminate the Flock contract at the end of its current one-year term; cameras stay up until the renewal date next ye\u2026",
+      "contract_value": "$50K",
       "contract_term": null,
-      "source_url": "https://gray-kcrg-prod.cdn.arcpublishing.com/2026/11/18/cedar-rapids-city-council-approves-switch-flock-axon-license-plate-readers/"
+      "source_url": "https://kirksvilledailyexpress.com/2026/11/28/kirksville-city-council-terminates-flock-camera-contract/"
     }
   ],
   "latest_adoptions": [],
@@ -124,7 +124,7 @@
   ],
   "per_vendor_counts": {
     "Flock Safety": {
-      "dropped": 103,
+      "dropped": 104,
       "wins": 0
     },
     "Axon": {
