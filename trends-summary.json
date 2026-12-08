@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
-  "version": "2026-12-07.2",
-  "generated_at": "2026-12-07T20:17:01Z",
+  "version": "2026-12-08.2",
+  "generated_at": "2026-12-08T07:11:03Z",
   "as_of_date": "2026-12-03",
   "full_log_url": "https://github.com/sighting-app/sighting-trends/blob/main/churn-log.md",
   "counts": {
@@ -11,7 +11,18 @@
     "ij_cancellations": 314,
     "eff_sls_cancelled": "450+"
   },
-  "hook_line": "Fresno switched from Flock to Axon, $26.6M over 5yr \u2014 the 9th confirmed Axon win.",
+  "hook_line": "Fresno switched from Flock to Axon, $26.6M over 5yr \u2014 the 5th switch from Flock.",
+  "stats": {
+    "by_outcome": {
+      "cancelled": 82,
+      "switched": 5,
+      "voted-down": 7,
+      "paused": 7,
+      "deactivated": 2,
+      "proposed": 1
+    },
+    "events_last_30_days": 19
+  },
   "latest_events": [
     {
       "id": "fresno-ca-switched-2026-12-03",

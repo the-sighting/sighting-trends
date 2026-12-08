@@ -75,7 +75,7 @@ full log at every regeneration; the publisher never hand-edits them.
 |---|---|---|---|---|---|
 | 1.3.1 | `hook_line` | string | Required | One sentence, plain language, no hype, no exclamation mark. It is the newest event, stated in one line — not the most dramatic event. It must name the place, the event type in taxonomy words (see §1.4.4), and, where the event supports it, the running count it advances. Max 200 characters. Example: "Providence voted down Flock cameras, 9–3 — the 101st city to drop Flock." (Note: the discoverability doc's example used "banned" — that is not a taxonomy value; the corrected example above uses "voted down".) | The hook, shown in two places: the one-line trends strip at the top of the log screen, and the top of "Follow the Trends" as "What's trending: [hook_line]". 16sp — the largest text on the Trends screen. |
 
-The hook line is generated from the newest event at regeneration time; it is stored as a field (not computed by the app) so the publisher controls the wording and the app never has to compose a sentence from event fields. (RULED Dec 5, 2026 — §5 point 3: derived mechanically from the newest event with a fixed template; the publisher may hand-edit before publish.)
+The hook line is generated from the newest event at regeneration time; it is stored as a field (not computed by the app) so the publisher controls the wording and the app never has to compose a sentence from event fields. (RULED Dec 5, 2026 — §5 point 3: derived mechanically from the newest event with a fixed template; the publisher may hand-edit before publish.) For a switched newest event the template is "{city} switched from Flock to {incoming vendor} — the {ordinal} switch from Flock." (Dec 8, 2026 — Sonny: switches, not Axon. The vendor comes from the event's `incoming_vendor` field, never hardcoded — the old template printed "to Axon" for a switch to any vendor — and the tail counts switches from Flock, not Axon wins.)
 
 ### 1.4 Latest events — five, newest-first
 
@@ -172,6 +172,20 @@ Current headline deals (from the churn log, to be carried in v1):
 Status changes (proposed → cancelled / approved / rejected) are not
 corrections: they are recorded in the log as status-change records and the
 summary uses the latest status, with the event keeping its original `id`.
+
+### 1.9 Stats block — numbers at a glance (added Dec 8, 2026)
+
+The home "Follow the Trends" card shows the numbers at a glance. The
+`stats` block carries the analysis the card renders; it is additive and
+optional — a file without it still parses, and the app shows the five
+counts alone. It does not bump `schema_version` (§1.1.1): no field was
+renamed or retyped, and the app renders without `stats` when absent.
+
+| # | Field | Type | Req. | Format / constraints | App use |
+|---|---|---|---|---|---|
+| 1.9.1 | `stats` | object | Optional | Added Dec 8, 2026. Carries the outcome breakdown and the pace, computed from the churn log at regeneration. | Home trends card stats block. Absent → counts alone. |
+| 1.9.2 | `stats.by_outcome` | object (map) | Required within `stats` | Keys are the six taxonomy values (§1.4.6): `"cancelled"`, `"switched"`, `"voted-down"`, `"paused"`, `"deactivated"`, `"proposed"`. Values are integers ≥ 0. The six values sum to `counts.flock_cities_dropped` — the breakdown of all dropped cities, after applied status changes (a row's effective status, not its original text). The app shows only outcomes above zero, one per line under "Of the N drops:" (plain list, Dec 8, 2026). | Home trends card: "Of the 104 drops:" then one line per outcome — "Cancelled 82", "Switched 5", "Voted down 7", "Paused 7", "Deactivated 2", "Proposed 1". |
+| 1.9.3 | `stats.events_last_30_days` | integer | Required within `stats` | ≥ 0. Count of log events dated within 30 days back from `as_of_date` (the newest event), not from today — the data is event-dated. | Home trends card: "19 events in the last 30 days". |
 
 ## 2. Complete example document
 

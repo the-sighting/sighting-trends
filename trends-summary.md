@@ -1,6 +1,6 @@
 # Follow the Trends — weekly summary
 
-**Version:** 2026-12-07.2
+**Version:** 2026-12-08.2
 
 **Trends as of:** Dec 3, 2026
 
@@ -8,7 +8,7 @@
 
 ## What's trending
 
-Fresno switched from Flock to Axon, $26.6M over 5yr — the 9th confirmed Axon win.
+Fresno switched from Flock to Axon, $26.6M over 5yr — the 5th switch from Flock.
 
 ## Counts
 
