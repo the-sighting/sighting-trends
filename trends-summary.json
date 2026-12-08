@@ -1,29 +1,42 @@
 {
   "schema_version": 3,
-  "version": "2026-12-08.2",
-  "generated_at": "2026-12-08T07:11:03Z",
-  "as_of_date": "2026-12-03",
+  "version": "2026-12-08.3",
+  "generated_at": "2026-12-08T17:49:40Z",
+  "as_of_date": "2026-12-07",
   "full_log_url": "https://github.com/sighting-app/sighting-trends/blob/main/churn-log.md",
   "counts": {
     "flock_cities_dropped": 104,
-    "axon_wins": 9,
+    "axon_wins": 10,
     "cities_adopted": 0,
     "ij_cancellations": 314,
     "eff_sls_cancelled": "450+"
   },
-  "hook_line": "Fresno switched from Flock to Axon, $26.6M over 5yr \u2014 the 5th switch from Flock.",
+  "hook_line": "Cleveland switched from Flock to Axon, $1.3M over 5yr \u2014 the 6th switch from Flock.",
   "stats": {
     "by_outcome": {
       "cancelled": 82,
-      "switched": 5,
+      "switched": 6,
       "voted-down": 7,
       "paused": 7,
       "deactivated": 2,
-      "proposed": 1
+      "proposed": 0
     },
-    "events_last_30_days": 19
+    "events_last_30_days": 16
   },
   "latest_events": [
+    {
+      "id": "cleveland-oh-switched-2026-12-07",
+      "city": "Cleveland",
+      "state": "OH",
+      "date": "2026-12-07",
+      "event_type": "switched",
+      "outgoing_vendor": "Flock Safety",
+      "incoming_vendor": "Axon",
+      "summary": "Full Council approved the Axon contract 9-6 (Ordinance 1378-2026, Passed Dec 7, 2026).",
+      "contract_value": "$1.3M",
+      "contract_term": "5yr",
+      "source_url": "https://www.wkyc.com/article/news/local/cleveland/cleveland-city-council-approves-proposal-replace-flock-safety-cameras-axon-license-plate-readers/95-48f2d7d9-e35d-432e-a1c1-195a3d9b07d6"
+    },
     {
       "id": "fresno-ca-switched-2026-12-03",
       "city": "Fresno",
@@ -75,19 +88,6 @@
       "contract_value": null,
       "contract_term": null,
       "source_url": "https://getflockaware.com/flock-cameras/cities-removing-flock-cameras/"
-    },
-    {
-      "id": "kirksville-mo-cancelled-2026-11-23",
-      "city": "Kirksville",
-      "state": "MO",
-      "date": "2026-11-23",
-      "event_type": "cancelled",
-      "outgoing_vendor": "Flock Safety",
-      "incoming_vendor": null,
-      "summary": "Cancelled \u2014 council voted unanimously to terminate the Flock contract at the end of its current one-year term; cameras stay up until the renewal date next ye\u2026",
-      "contract_value": "$50K",
-      "contract_term": null,
-      "source_url": "https://kirksvilledailyexpress.com/2026/11/28/kirksville-city-council-terminates-flock-camera-contract/"
     }
   ],
   "latest_adoptions": [],
@@ -140,7 +140,7 @@
     },
     "Axon": {
       "dropped": 0,
-      "wins": 9
+      "wins": 10
     },
     "Genetec": {
       "dropped": 0,
