@@ -1,14 +1,14 @@
 {
   "schema_version": 3,
-  "version": "2026-12-08.3",
-  "generated_at": "2026-12-08T17:49:40Z",
+  "version": "2026-12-11.1",
+  "generated_at": "2026-12-11T14:30:27Z",
   "as_of_date": "2026-12-07",
-  "full_log_url": "https://github.com/sighting-app/sighting-trends/blob/main/churn-log.md",
+  "full_log_url": "https://github.com/the-sighting/sighting-trends/blob/main/churn-log.md",
   "counts": {
     "flock_cities_dropped": 104,
     "axon_wins": 10,
     "cities_adopted": 0,
-    "ij_cancellations": 314,
+    "ij_cancellations": 318,
     "eff_sls_cancelled": "450+"
   },
   "hook_line": "Cleveland switched from Flock to Axon, $1.3M over 5yr \u2014 the 6th switch from Flock.",

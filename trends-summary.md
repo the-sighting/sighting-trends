@@ -1,10 +1,10 @@
 # Follow the Trends — weekly summary
 
-**Version:** 2026-12-08.3
+**Version:** 2026-12-11.1
 
 **Trends as of:** Dec 7, 2026
 
-**Full churn log:** https://github.com/sighting-app/sighting-trends/blob/main/churn-log.md
+**Full churn log:** https://github.com/the-sighting/sighting-trends/blob/main/churn-log.md
 
 ## What's trending
 
@@ -15,7 +15,7 @@ Cleveland switched from Flock to Axon, $1.3M over 5yr — the 6th switch from Fl
 - Cities that have dropped Flock: **104**
 - Cities that have adopted ALPR: **0**
 - Confirmed Axon wins: **10**
-- Institute for Justice cancellations: **314**
+- Institute for Justice cancellations: **318**
 - EFF / Surveillance Technology Oversight Project: **450+**
 
 Counts reflect the churn log as compiled Dec 7, 2026.
@@ -70,7 +70,7 @@ Source: TechCrunch, Dec 2, 2026 — https://techcrunch.com/2026/12/02/flock-to-l
 
 ### Institute for Justice cancellations database — Dec 1, 2026
 
-The Institute for Justice database lists 314 local governments that cancelled or did not renew license-plate-reader contracts (312 unique jurisdictions; two are listed twice). 223 of them were not in our churn log.
+The Institute for Justice database lists 318 local governments that cancelled or did not renew license-plate-reader contracts.
 
 Source: Institute for Justice, as of Dec 1, 2026 — https://ij.org/article/institute-for-justice-unveils-new-database-tracking-cancelations-of-license-plate-reader-contracts/
 

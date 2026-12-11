@@ -3,7 +3,7 @@
 **Status: RULED Dec 5, 2026 (Sonny) — all 9 open points ruled; point 10 ruled Dec 6, 2026 (Sonny).** This document defines the one summary file the Sighting app
 reads for "Follow the Trends". Nothing in this schema is implemented yet; no
 code reads or writes this file. The trends repo now exists
-(`github.com/sighting-app/sighting-trends`, created Dec 4, 2026, public). The summary file was first published there Dec 4, 2026 in Markdown; the JSON file and this schema doc are placed at the next publish (see §5 point 8).
+(`github.com/the-sighting/sighting-trends`, created Dec 4, 2026, public). The summary file was first published there Dec 4, 2026 in Markdown; the JSON file and this schema doc are placed at the next publish (see §5 point 8).
 
 ## 0. What this schema is for — and the F-A6 resolution
 
@@ -36,7 +36,7 @@ Related rulings this schema encodes:
   carve-out from the no-exclamation-mark rule.
 - **D5/D6:** contribution preview and undo window are app-side; not in this file.
 - **Host:** GitHub raw from the separate clean public trends repo
-  (`sighting-app/sighting-trends`), never the app repo. The app fetches on mobile data or Wi-Fi (auto-check) or on manual "check for updates"; offline it shows the bundled copy
+  (`the-sighting/sighting-trends`), never the app repo. The app fetches on mobile data or Wi-Fi (auto-check) or on manual "check for updates"; offline it shows the bundled copy
   with its date. The app does a full-file replacement, never a merge or diff.
 
 ## 1. Field table
@@ -201,7 +201,7 @@ the taxonomy are asserted as current fact in this draft.
   "version": "2026-12-04.1",
   "generated_at": "2026-12-04T14:30:00Z",
   "as_of_date": "2026-12-04",
-  "full_log_url": "https://github.com/sighting-app/sighting-trends/blob/main/churn-log.md",
+  "full_log_url": "https://github.com/the-sighting/sighting-trends/blob/main/churn-log.md",
   "counts": {
     "flock_cities_dropped": 101,
     "axon_wins": 8,
