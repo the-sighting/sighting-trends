@@ -1,56 +1,56 @@
 # Follow the Trends — weekly summary
 
-**Version:** 2026-12-11.1
+**Version:** 2026-12-12.1
 
-**Trends as of:** Dec 7, 2026
+**Trends as of:** Dec 10, 2026
 
 **Full churn log:** https://github.com/the-sighting/sighting-trends/blob/main/churn-log.md
 
 ## What's trending
 
-Cleveland switched from Flock to Axon, $1.3M over 5yr — the 6th switch from Flock.
+La Crosse dropped Flock — the 105th city to drop Flock.
 
 ## Counts
 
-- Cities that have dropped Flock: **104**
+- Cities that have dropped Flock: **105**
 - Cities that have adopted ALPR: **0**
 - Confirmed Axon wins: **10**
 - Institute for Justice cancellations: **318**
 - EFF / Surveillance Technology Oversight Project: **450+**
 
-Counts reflect the churn log as compiled Dec 7, 2026.
+Counts reflect the churn log as compiled Dec 10, 2026.
 
 ## Latest events — five, newest first
 
-### 1. Cleveland, OH — Dec 7, 2026 — Switched
+### 1. La Crosse, WI — Dec 10, 2026 — Cancelled
+
+Cancelled — Common Council voted unanimously to terminate the Flock Safety contract and remove eight cameras within 30 days, covered until taken down.
+
+Source: https://www.wrn.com/wisconsin-pm-news-summary-146/
+
+### 2. Cleveland, OH — Dec 7, 2026 — Switched
 
 Full Council approved the Axon contract 9-6 (Ordinance 1378-2026, Passed Dec 7, 2026).
 
 Source: https://www.wkyc.com/article/news/local/cleveland/cleveland-city-council-approves-proposal-replace-flock-safety-cameras-axon-license-plate-readers/95-48f2d7d9-e35d-432e-a1c1-195a3d9b07d6
 
-### 2. Fresno, CA — Dec 3, 2026 — Switched
+### 3. Fresno, CA — Dec 3, 2026 — Switched
 
 Axon package approved 7-0 (Legistar ID 26-1576, Passed Dec 3, 2026).
 
 Source: https://agendas.fresno.gov/hmn/legislation/id-26-1576-22280
 
-### 3. Providence, RI — Dec 3, 2026 — Voted down
+### 4. Providence, RI — Dec 3, 2026 — Voted down
 
 Voted down — council passed the ordinance banning Flock cameras on second reading, 9–3. Mayor Brett Smiley plans to veto; an override needs 10 votes.
 
 Source: https://www.providencejournal.com/story/news/public-safety/2026/12/04/providence-city-council-votes-to-ban-flock-license-plate-cameras/93078449007
 
-### 4. Columbus, OH — Dec 2, 2026 — Cancelled
+### 5. Columbus, OH — Dec 2, 2026 — Cancelled
 
 Cancelled — council will not renew the Flock contract; it expires Dec 25, 2026.
 
 Source: https://www.wosu.org/politics-government/2026-12-02/columbus-city-council-will-not-renew-flock-contract-after-reported-misuse-by-police-officers
-
-### 5. Grand Blanc Township, MI — Nov 24, 2026 — Cancelled
-
-Cancelled — township board voted 5–2 to end Flock contract immediately, have cameras removed, 3 months after renewing it.
-
-Source: https://getflockaware.com/flock-cameras/cities-removing-flock-cameras/
 
 ## Latest adoptions — newest first
 
@@ -83,7 +83,7 @@ Source: Institute for Justice, as of Dec 1, 2026 — https://ij.org/article/inst
 
 ## Per-vendor counts
 
-- **Flock Safety:** 104 cities dropped, 0 wins
+- **Flock Safety:** 105 cities dropped, 0 wins
 - **Axon:** 0 dropped, 10 wins
 - **Genetec:** 0 dropped, 1 win
 - **Motorola:** 0 dropped, 1 win

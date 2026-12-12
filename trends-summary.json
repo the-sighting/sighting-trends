@@ -1,29 +1,42 @@
 {
   "schema_version": 3,
-  "version": "2026-12-11.1",
-  "generated_at": "2026-12-11T14:30:27Z",
-  "as_of_date": "2026-12-07",
+  "version": "2026-12-12.1",
+  "generated_at": "2026-12-12T15:21:37Z",
+  "as_of_date": "2026-12-10",
   "full_log_url": "https://github.com/the-sighting/sighting-trends/blob/main/churn-log.md",
   "counts": {
-    "flock_cities_dropped": 104,
+    "flock_cities_dropped": 105,
     "axon_wins": 10,
     "cities_adopted": 0,
     "ij_cancellations": 318,
     "eff_sls_cancelled": "450+"
   },
-  "hook_line": "Cleveland switched from Flock to Axon, $1.3M over 5yr \u2014 the 6th switch from Flock.",
+  "hook_line": "La Crosse dropped Flock \u2014 the 105th city to drop Flock.",
   "stats": {
     "by_outcome": {
-      "cancelled": 82,
+      "cancelled": 83,
       "switched": 6,
       "voted-down": 7,
       "paused": 7,
       "deactivated": 2,
       "proposed": 0
     },
-    "events_last_30_days": 16
+    "events_last_30_days": 15
   },
   "latest_events": [
+    {
+      "id": "la-crosse-wi-cancelled-2026-12-10",
+      "city": "La Crosse",
+      "state": "WI",
+      "date": "2026-12-10",
+      "event_type": "cancelled",
+      "outgoing_vendor": "Flock Safety",
+      "incoming_vendor": null,
+      "summary": "Cancelled \u2014 Common Council voted unanimously to terminate the Flock Safety contract and remove eight cameras within 30 days, covered until taken down.",
+      "contract_value": null,
+      "contract_term": null,
+      "source_url": "https://www.wrn.com/wisconsin-pm-news-summary-146/"
+    },
     {
       "id": "cleveland-oh-switched-2026-12-07",
       "city": "Cleveland",
@@ -75,19 +88,6 @@
       "contract_value": null,
       "contract_term": null,
       "source_url": "https://www.wosu.org/politics-government/2026-12-02/columbus-city-council-will-not-renew-flock-contract-after-reported-misuse-by-police-officers"
-    },
-    {
-      "id": "grand-blanc-township-mi-cancelled-2026-11-24",
-      "city": "Grand Blanc Township",
-      "state": "MI",
-      "date": "2026-11-24",
-      "event_type": "cancelled",
-      "outgoing_vendor": "Flock Safety",
-      "incoming_vendor": null,
-      "summary": "Cancelled \u2014 township board voted 5\u20132 to end Flock contract immediately, have cameras removed, 3 months after renewing it.",
-      "contract_value": null,
-      "contract_term": null,
-      "source_url": "https://getflockaware.com/flock-cameras/cities-removing-flock-cameras/"
     }
   ],
   "latest_adoptions": [],
@@ -135,7 +135,7 @@
   ],
   "per_vendor_counts": {
     "Flock Safety": {
-      "dropped": 104,
+      "dropped": 105,
       "wins": 0
     },
     "Axon": {
