@@ -1,6 +1,6 @@
 # Follow the Trends — weekly summary
 
-**Version:** 2026-12-12.1
+**Version:** 2026-12-13.1
 
 **Trends as of:** Dec 10, 2026
 
@@ -8,11 +8,11 @@
 
 ## What's trending
 
-La Crosse dropped Flock — the 105th city to drop Flock.
+La Crosse dropped Flock — the 107th city to drop Flock.
 
 ## Counts
 
-- Cities that have dropped Flock: **105**
+- Cities that have dropped Flock: **107**
 - Cities that have adopted ALPR: **0**
 - Confirmed Axon wins: **10**
 - Institute for Justice cancellations: **318**
@@ -34,23 +34,23 @@ Full Council approved the Axon contract 9-6 (Ordinance 1378-2026, Passed Dec 7, 
 
 Source: https://www.wkyc.com/article/news/local/cleveland/cleveland-city-council-approves-proposal-replace-flock-safety-cameras-axon-license-plate-readers/95-48f2d7d9-e35d-432e-a1c1-195a3d9b07d6
 
-### 3. Fresno, CA — Dec 3, 2026 — Switched
+### 3. Lake Zurich, IL — Dec 7, 2026 — Cancelled
+
+Cancelled — Village Board voted 4–3 to discontinue the Flock agreement, President Thomas Poynton breaking a 3–3 trustee tie; 6 fixed cameras, $20,100/yr five…
+
+Source: https://lakecountytea.com/lake-zurich-flock-cameras
+
+### 4. Fresno, CA — Dec 3, 2026 — Switched
 
 Axon package approved 7-0 (Legistar ID 26-1576, Passed Dec 3, 2026).
 
 Source: https://agendas.fresno.gov/hmn/legislation/id-26-1576-22280
 
-### 4. Providence, RI — Dec 3, 2026 — Voted down
+### 5. Providence, RI — Dec 3, 2026 — Voted down
 
 Voted down — council passed the ordinance banning Flock cameras on second reading, 9–3. Mayor Brett Smiley plans to veto; an override needs 10 votes.
 
 Source: https://www.providencejournal.com/story/news/public-safety/2026/12/04/providence-city-council-votes-to-ban-flock-license-plate-cameras/93078449007
-
-### 5. Columbus, OH — Dec 2, 2026 — Cancelled
-
-Cancelled — council will not renew the Flock contract; it expires Dec 25, 2026.
-
-Source: https://www.wosu.org/politics-government/2026-12-02/columbus-city-council-will-not-renew-flock-contract-after-reported-misuse-by-police-officers
 
 ## Latest adoptions — newest first
 
@@ -83,7 +83,7 @@ Source: Institute for Justice, as of Dec 1, 2026 — https://ij.org/article/inst
 
 ## Per-vendor counts
 
-- **Flock Safety:** 105 cities dropped, 0 wins
+- **Flock Safety:** 107 cities dropped, 0 wins
 - **Axon:** 0 dropped, 10 wins
 - **Genetec:** 0 dropped, 1 win
 - **Motorola:** 0 dropped, 1 win

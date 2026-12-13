@@ -1,27 +1,27 @@
 {
   "schema_version": 3,
-  "version": "2026-12-12.1",
-  "generated_at": "2026-12-12T15:21:37Z",
+  "version": "2026-12-13.1",
+  "generated_at": "2026-12-13T00:58:30Z",
   "as_of_date": "2026-12-10",
   "full_log_url": "https://github.com/the-sighting/sighting-trends/blob/main/churn-log.md",
   "counts": {
-    "flock_cities_dropped": 105,
+    "flock_cities_dropped": 107,
     "axon_wins": 10,
     "cities_adopted": 0,
     "ij_cancellations": 318,
     "eff_sls_cancelled": "450+"
   },
-  "hook_line": "La Crosse dropped Flock \u2014 the 105th city to drop Flock.",
+  "hook_line": "La Crosse dropped Flock \u2014 the 107th city to drop Flock.",
   "stats": {
     "by_outcome": {
-      "cancelled": 83,
+      "cancelled": 85,
       "switched": 6,
       "voted-down": 7,
       "paused": 7,
       "deactivated": 2,
       "proposed": 0
     },
-    "events_last_30_days": 15
+    "events_last_30_days": 17
   },
   "latest_events": [
     {
@@ -51,6 +51,19 @@
       "source_url": "https://www.wkyc.com/article/news/local/cleveland/cleveland-city-council-approves-proposal-replace-flock-safety-cameras-axon-license-plate-readers/95-48f2d7d9-e35d-432e-a1c1-195a3d9b07d6"
     },
     {
+      "id": "lake-zurich-il-cancelled-2026-12-07",
+      "city": "Lake Zurich",
+      "state": "IL",
+      "date": "2026-12-07",
+      "event_type": "cancelled",
+      "outgoing_vendor": "Flock Safety",
+      "incoming_vendor": null,
+      "summary": "Cancelled \u2014 Village Board voted 4\u20133 to discontinue the Flock agreement, President Thomas Poynton breaking a 3\u20133 trustee tie; 6 fixed cameras, $20,100/yr five\u2026",
+      "contract_value": "$20K",
+      "contract_term": null,
+      "source_url": "https://lakecountytea.com/lake-zurich-flock-cameras"
+    },
+    {
       "id": "fresno-ca-switched-2026-12-03",
       "city": "Fresno",
       "state": "CA",
@@ -75,19 +88,6 @@
       "contract_value": null,
       "contract_term": null,
       "source_url": "https://www.providencejournal.com/story/news/public-safety/2026/12/04/providence-city-council-votes-to-ban-flock-license-plate-cameras/93078449007"
-    },
-    {
-      "id": "columbus-oh-cancelled-2026-12-02",
-      "city": "Columbus",
-      "state": "OH",
-      "date": "2026-12-02",
-      "event_type": "cancelled",
-      "outgoing_vendor": "Flock Safety",
-      "incoming_vendor": null,
-      "summary": "Cancelled \u2014 council will not renew the Flock contract; it expires Dec 25, 2026.",
-      "contract_value": null,
-      "contract_term": null,
-      "source_url": "https://www.wosu.org/politics-government/2026-12-02/columbus-city-council-will-not-renew-flock-contract-after-reported-misuse-by-police-officers"
     }
   ],
   "latest_adoptions": [],
@@ -135,7 +135,7 @@
   ],
   "per_vendor_counts": {
     "Flock Safety": {
-      "dropped": 105,
+      "dropped": 107,
       "wins": 0
     },
     "Axon": {
