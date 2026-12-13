@@ -1,6 +1,6 @@
 # Follow the Trends — weekly summary
 
-**Version:** 2026-12-13.1
+**Version:** 2026-12-13.2
 
 **Trends as of:** Dec 10, 2026
 
@@ -8,7 +8,7 @@
 
 ## What's trending
 
-La Crosse dropped Flock — the 107th city to drop Flock.
+La Crosse dropped Flock — 107 cities have now dropped Flock.
 
 ## Counts
 
