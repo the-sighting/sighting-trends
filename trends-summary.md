@@ -1,6 +1,6 @@
 # Follow the Trends — weekly summary
 
-**Version:** 2026-12-18.1
+**Version:** 2026-12-21.1
 
 **Trends as of:** Dec 10, 2026
 
@@ -15,7 +15,7 @@ La Crosse dropped Flock — 107 cities have now dropped Flock.
 - Cities that have dropped Flock: **107**
 - Cities that have adopted ALPR: **0**
 - Confirmed Axon wins: **10**
-- Institute for Justice cancellations: **320**
+- Institute for Justice cancellations: **323**
 - EFF / Surveillance Technology Oversight Project: **450+**
 
 Counts reflect the churn log as compiled Dec 10, 2026.
@@ -70,7 +70,7 @@ Source: TechCrunch, Dec 2, 2026 — https://techcrunch.com/2026/12/02/flock-to-l
 
 ### Institute for Justice cancellations database — Dec 1, 2026
 
-The Institute for Justice database lists 320 local governments that cancelled or did not renew license-plate-reader contracts.
+The Institute for Justice database lists 323 local governments that cancelled or did not renew license-plate-reader contracts.
 
 Source: Institute for Justice, as of Dec 1, 2026 — https://ij.org/article/institute-for-justice-unveils-new-database-tracking-cancelations-of-license-plate-reader-contracts/
 

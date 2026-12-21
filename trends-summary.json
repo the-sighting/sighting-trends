@@ -1,14 +1,14 @@
 {
   "schema_version": 3,
-  "version": "2026-12-18.1",
-  "generated_at": "2026-12-18T14:29:31Z",
+  "version": "2026-12-21.1",
+  "generated_at": "2026-12-21T14:41:42Z",
   "as_of_date": "2026-12-10",
   "full_log_url": "https://github.com/the-sighting/sighting-trends/blob/main/churn-log.md",
   "counts": {
     "flock_cities_dropped": 107,
     "axon_wins": 10,
     "cities_adopted": 0,
-    "ij_cancellations": 320,
+    "ij_cancellations": 323,
     "eff_sls_cancelled": "450+"
   },
   "hook_line": "La Crosse dropped Flock \u2014 107 cities have now dropped Flock.",
