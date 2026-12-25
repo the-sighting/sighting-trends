@@ -1,6 +1,6 @@
 # Follow the Trends — weekly summary
 
-**Version:** 2026-12-21.1
+**Version:** 2026-12-25.1
 
 **Trends as of:** Dec 10, 2026
 
