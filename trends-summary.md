@@ -1,8 +1,10 @@
 # Follow the Trends — weekly summary
 
-**Version:** 2026-12-25.1
+**Version:** 2026-12-25.2
 
 **Trends as of:** Dec 10, 2026
+
+**Published:** Dec 25, 2026
 
 **Full churn log:** https://github.com/the-sighting/sighting-trends/blob/main/churn-log.md
 

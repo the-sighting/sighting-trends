@@ -1,7 +1,8 @@
 {
   "schema_version": 3,
-  "version": "2026-12-25.1",
-  "generated_at": "2026-12-25T14:47:59Z",
+  "version": "2026-12-25.2",
+  "generated_at": "2026-12-25T15:03:59Z",
+  "published_date": "2026-12-25",
   "as_of_date": "2026-12-10",
   "full_log_url": "https://github.com/the-sighting/sighting-trends/blob/main/churn-log.md",
   "counts": {
